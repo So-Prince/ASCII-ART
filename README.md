@@ -1,80 +1,28 @@
-What is ASCII Art?
+# ASCII Art Exercises
 
-ASCII art is a technique of creating images using text characters instead of pixels.
+A collection of learning materials and implementations exploring text-based visual output using ASCII characters.
 
-The term comes from ASCII (American Standard Code for Information Interchange), which is a system that assigns numbers to characters like:
+## What is ASCII art?
+ASCII art represents shapes, objects, or images with printable text characters arranged in rows and columns. Monospaced fonts preserve the spacing required for the intended appearance.
 
-A → 65
-a → 97
-0 → 48
-# → 35
+## Repository contents
+The repository includes learning notes and exercise directories covering basic ASCII-art concepts and file-output variations. Review each exercise directory for its own implementation and usage instructions.
 
-Originally, computers could only display text—not images—so developers used characters to simulate graphics.
+## Concepts explored
+- Character grids and fixed-width text
+- String construction and formatting
+- Terminal output
+- Reading and writing text files
+- Translating visual patterns into program logic
 
-🎨 Core Idea
+## Requirements
+Requirements vary by exercise. For Go-based exercises, install Go and verify it with:
+    go version
 
-ASCII art works by arranging characters in rows and columns to visually resemble shapes.
+## Usage
+Open the relevant exercise directory and follow its source-level instructions. Do not assume every subdirectory has the same command or feature set.
 
-Example:
+## Author
+Prince Ofuru Solomon — https://github.com/So-Prince
 
-  *
- ***
-*****
- ***
-  *
-
-This is just text—but your brain interprets it as a shape.
-
-🧱 Building Blocks of ASCII Art
-1. Characters as Pixels
-
-Think of each character as a pixel.
-
-Some commonly used characters:
-
-Character	Use
-#	Solid / filled areas
-.	Light shading
-*	Highlights
-`/ \	`
-@	Dense/dark regions
-2. Density Matters
-
-Different characters give different “weights”:
-
-@  (very dark)
-#  
-*  
-.  (very light)
-
-This is how detailed ASCII images are made—by choosing characters based on intensity.
-
-3. Fixed Width (Very Important)
-
-ASCII art relies on monospace fonts (every character has equal width).
-
-If spacing breaks, the image breaks.
-
-🧩 Types of ASCII Art
-1. Simple ASCII Art
-
-Basic shapes:
-
-+-----+
-|     |
-+-----+
-2. Text-Based Drawing
-
-Example (face):
-
-  O   O
-    ^
-  \___/
-3. Complex ASCII Art
-
-Highly detailed images:
-
-@@@@@@@%%%%%%########
-@@@@@@%%%%%######****
-
-These often come from image-to-ASCII conversion algorithms.
+*Learning repository; individual exercises may have different levels of completion.*
